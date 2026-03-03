@@ -83,3 +83,8 @@ Usage
 -   Type your messages in the input field and press send to broadcast them to all connected users.
 
 -   Use the media sharing options to send files or images.
+
+License
+-------
+
+This project is licensed under the terms provided in the [LICENSE](./LICENSE) file.
